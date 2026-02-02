@@ -1,0 +1,37 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Construcción
+dist/
+build/
+.vercel
+out/
+
+# Entorno e Información Sensible
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.log
+
+# Editor & System
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Antigravity/AI tools
+.gemini/
+.antigravity/
+brain/
+implementation_plan.md
+task.md
+walkthrough.md
+uploaded_media_*.png
